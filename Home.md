@@ -1,3 +1,4 @@
 # Kamina
+![](./logo/kamina_logo.svg)
 **Kamina**(or **Blockchan**) is a decentralized social networking platform, pro free-speech, divided in communities and with a “unique” government system. It seeks to fight facebook(the zucc from now on) and its censorship rules.  
 Feel free to join us in the development!
